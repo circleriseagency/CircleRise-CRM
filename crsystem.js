@@ -257,7 +257,7 @@ async function loadDashboard() {
         console.log("USER DATA:", user); // 🔍 debug (check console)
 
         // 🔥 Inject data into UI
-        document.getElementById("marketerName").textContent = `Welcome, ${user.Full_Name}`;
+        document.getElementById("marketerName").textContent = `Welcome, ${user.Username}`;
         document.getElementById("marketerId").textContent = `ID: ${user.UniqueID}`;
 
      //   document.getElementById("profileIcon").textContent = user.Full_Name.charAt(0);
